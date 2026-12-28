@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookOasis | Self-hosted server for comics, e-books and audiobooks</title>
+<meta name="description" content="BookOasis is an open-source server that keeps your ZIP and CBZ comics, EPUBs, PDFs and audiobooks on your own machine and opens them in any browser.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BookOasis">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="BookOasis | Self-hosted server for comics, e-books and audiobooks">
+<meta property="og:description" content="Keep your comics, books and audiobooks on your own server and read them in a browser.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://bookoasis.carls-dev.org/en/">
+<meta property="og:url" content="https://bookoasis.carls-dev.org/en/">
+<meta property="og:image" content="https://bookoasis.carls-dev.org/assets/og-en.png">
+<link rel="alternate" hreflang="ko" href="https://bookoasis.carls-dev.org/">
+<link rel="alternate" hreflang="en" href="https://bookoasis.carls-dev.org/en/">
+<link rel="alternate" hreflang="x-default" href="https://bookoasis.carls-dev.org/en/">
+<link rel="icon" href="../assets/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/BlackHanSans-page.woff2?v=5fdaa33707" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=5fdaa33707">
+<script src="../app.js?v=5fdaa33707" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "BookOasis",
+  "alternateName": "북오아시스",
+  "description": "Open-source server for reading your own comics, e-books and audiobooks in a browser",
+  "url": "https://bookoasis.carls-dev.org/en/",
+  "image": "https://bookoasis.carls-dev.org/assets/og-en.png",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Linux, Windows, macOS, Docker",
+  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "sameAs": "https://github.com/leeyj/BookOasis_stable"
+}
+</script>
+</head>
+<body>
+<header>
+<nav class="in" aria-label="Main"><b><img src="../assets/logo.png" width="38" height="38" alt="">BookOasis</b><a class="lang" href="../" lang="ko" hreflang="ko">한국어</a><div><a href="#how">How it works</a><a href="#look">Screens</a><a href="#feat">Features</a><a href="#link">Apps</a><a href="#install">Install</a><a href="https://github.com/leeyj/BookOasis_stable">GitHub</a></div></nav>
+<div class="pitch in">
+<h1>Read your library straight from the zip</h1>
+<p>ZIP and CBZ comics, EPUBs, PDFs and audiobooks. Files stay where they are on your server or NAS, and open in the browser on your PC or phone.</p>
+<div class="row"><a class="btn hot" href="#install">Install</a><a class="btn" href="#look">See the screens</a></div>
+<small>Free and open source (AGPLv3) · Docker, Windows, Linux, macOS</small>
+</div>
+<div class="scene"><svg viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs>
+<path id="fr" d="M0 0C28-52 104-66 158-4C146-8 138-6 132 2C122-10 112-10 104-2C94-14 82-14 74-4C62-14 46-12 0 0Z"/>
+<g id="palm"><path d="M-14 0C-6-90-4-170 26-262L42-258C20-170 16-90 20 0Z" fill="var(--trunk)"/><path d="M4 0C8-90 12-170 36-260L42-258C20-170 16-90 20 0Z" fill="var(--trunk2)"/>
+<g transform="translate(34-260)"><g fill="var(--leaf)"><use href="#fr" transform="rotate(38)"/><use href="#fr" transform="scale(-1 1) rotate(42)"/><use href="#fr" transform="rotate(-48) scale(.8)"/></g><g fill="var(--leaf2)"><use href="#fr" transform="rotate(-8)"/><use href="#fr" transform="scale(-1 1) rotate(-4)"/><use href="#fr" transform="scale(-1 1) rotate(-46) scale(.86)"/></g><circle cx="-7" cy="10" r="10" fill="var(--trunk)"/><circle cx="10" cy="13" r="10" fill="var(--trunk2)"/></g></g>
+<g id="tent"><path d="M0 0L70-108L96 0Z" fill="var(--c)"/><path d="M70-108L166-8L96 0Z" fill="var(--c2)"/><path d="M12 0L70-90L88 0Z" fill="var(--paper2)"/><path d="M24 0L70-72L80 0Z" fill="var(--paper)"/></g>
+</defs>
+<circle cx="1230" cy="150" r="66" fill="var(--sun)"/>
+<path d="M0 560C180 500 330 520 520 552C740 590 900 470 1130 486C1270 496 1360 530 1440 512V800H0Z" fill="var(--d1)"/>
+<g class="tent-red"><use href="#tent" transform="translate(1290 520) scale(.78)"/></g>
+<g class="tent-blue"><use href="#tent" transform="translate(610 578) scale(.62)"/></g>
+<path d="M0 640C220 560 420 590 640 624C880 660 1180 540 1440 590V800H0Z" fill="var(--d2)"/>
+<path d="M0 640C220 560 420 590 640 624C500 640 330 650 0 720Z" fill="var(--d1)" opacity=".55"/>
+<use id="pl" href="#palm" transform="translate(800 520) scale(1.02)"/><use href="#palm" transform="translate(1270 500) scale(-1.2 1.2)"/><use href="#palm" transform="translate(1060 480) scale(.72)"/>
+<path d="M0 730C260 660 420 720 640 762C900 806 1200 740 1440 744V800H0Z" fill="var(--d3)"/>
+<path d="M0 730C260 660 420 720 640 762C420 750 240 740 0 790Z" fill="var(--d2)" opacity=".7"/>
+</svg>
+<div class="shots"><img class="pc" src="../assets/img/pc-home.webp" width="1600" height="1000" alt="BookOasis home screen on a PC, with rows of recently read and newly added covers"><img class="ph" src="../assets/img/mobile-comic.webp" width="600" height="1298" alt="A comic page open on a phone"></div></div>
+</header>
+
+<main>
+<section id="how"><div class="in">
+<h2>Open a 1 GB comic one page at a time</h2>
+<p class="lead">BookOasis notes where each page sits inside the archive. When you open a book, it goes to that spot and reads just that page. Drag the slider to see.</p>
+<div class="lab"><div>
+<div class="file"><strong>Adrift in the Star Sea 01.cbz</strong><small>200 pages · 1,000 MB</small></div>
+<div class="zip" id="zip" aria-hidden="true"></div>
+<label for="page">Page to read: <strong id="pn">74</strong></label>
+<input type="range" id="page" min="1" max="200" value="74">
+</div><div>
+<div class="bar"><div><span>Unpacking everything</span><strong>1,000 MB</strong></div><u><i></i></u></div>
+<div class="bar me"><div><span>BookOasis</span><strong>5 MB</strong></div><u><i></i></u></div>
+<p class="off"><small id="off">Goes to 365 MB into the file and reads only 5 MB</small></p>
+</div></div>
+<small>An illustration that assumes every page is the same size, not a benchmark.</small>
+<div class="steps"><div><h3>No second copy on disk</h3><p>Nothing is unpacked to disk, and your original files are left alone.</p></div><div><h3>The next page is ready</h3><p>While you read one page, the next ones are fetched, so turning feels quicker.</p></div><div><h3>Big files wait their turn</h3><p>Files that take long to analyse are handled in the background, so you can keep reading.</p></div></div>
+</div></section>
+
+<section id="look"><div class="in">
+<h2>The same library on PC and phone</h2>
+<p class="lead">Real screens from BookOasis 3.3.6. They were taken in Korean, but the whole interface is also available in English and follows your browser’s language. Click an image to enlarge it.</p>
+<div class="tabs" role="tablist" aria-label="Choose a screen">
+<button role="tab" id="g0" aria-controls="v0" aria-selected="true">Home</button><button role="tab" id="g1" aria-controls="v1" aria-selected="false" tabindex="-1">Library</button><button role="tab" id="g2" aria-controls="v2" aria-selected="false" tabindex="-1">Details</button><button role="tab" id="g3" aria-controls="v3" aria-selected="false" tabindex="-1">Comics</button><button role="tab" id="g4" aria-controls="v4" aria-selected="false" tabindex="-1">Novels</button>
+</div>
+<figure class="shot" role="tabpanel" id="v0" aria-labelledby="g0"><figcaption>Books in progress, new arrivals and this year’s reading goal on one screen.</figcaption><a href="../assets/img/pc-home.webp"><img class="pc" loading="lazy" src="../assets/img/pc-home.webp" width="1600" height="1000" alt="Home screen on a PC"></a><a class="m" href="../assets/img/mobile-home.webp"><img class="ph" loading="lazy" src="../assets/img/mobile-home.webp" width="600" height="1298" alt="Home screen on a phone"></a></figure>
+<figure class="shot" role="tabpanel" id="v1" aria-labelledby="g1" hidden><figcaption>Covers by category, sorted by title or by author.</figcaption><a href="../assets/img/pc-grid.webp"><img class="pc" loading="lazy" src="../assets/img/pc-grid.webp" width="1600" height="1000" alt="Library screen on a PC"></a><a class="m" href="../assets/img/mobile-grid.webp"><img class="ph" loading="lazy" src="../assets/img/mobile-grid.webp" width="600" height="1298" alt="Library screen on a phone"></a></figure>
+<figure class="shot" role="tabpanel" id="v2" aria-labelledby="g2" hidden><figcaption>Read the summary, see progress for each volume, and pick up where you left off.</figcaption><a href="../assets/img/pc-detail.webp"><img class="pc" loading="lazy" src="../assets/img/pc-detail.webp" width="1600" height="1000" alt="Details screen on a PC"></a><a class="m" href="../assets/img/mobile-detail.webp"><img class="ph" loading="lazy" src="../assets/img/mobile-detail.webp" width="600" height="1298" alt="Details screen on a phone"></a></figure>
+<figure class="shot" role="tabpanel" id="v3" aria-labelledby="g3" hidden><figcaption>Two pages side by side on a PC, one page at a time on a phone.</figcaption><a href="../assets/img/pc-comic.webp"><img class="pc" loading="lazy" src="../assets/img/pc-comic.webp" width="1600" height="1000" alt="Comics screen on a PC"></a><a class="m" href="../assets/img/mobile-comic.webp"><img class="ph" loading="lazy" src="../assets/img/mobile-comic.webp" width="600" height="1298" alt="Comics screen on a phone"></a></figure>
+<figure class="shot" role="tabpanel" id="v4" aria-labelledby="g4" hidden><figcaption>Text reflows to fit the screen, with a choice of background themes.</figcaption><a href="../assets/img/pc-epub.webp"><img class="pc" loading="lazy" src="../assets/img/pc-epub.webp" width="1600" height="1000" alt="Novels screen on a PC"></a><a class="m" href="../assets/img/mobile-epub.webp"><img class="ph" loading="lazy" src="../assets/img/mobile-epub.webp" width="600" height="1298" alt="Novels screen on a phone"></a></figure>
+<p class="after"><small>The books shown are fictional and were drawn with AI for this page.</small></p>
+</div></section>
+
+<section id="feat"><div class="in">
+<h2>Reading and listening in one tidy place</h2>
+<div class="group"><h3>A viewer for each format</h3><div>
+<div><h4>Comics and webtoons</h4><p>Two-page spreads, right-to-left reading, vertical scrolling and automatic page turning.</p></div>
+<div><h4>EPUB and TXT</h4><p>Change the background theme and add bookmarks. On a PC you can also highlight and take notes.</p></div>
+<div><h4>PDF</h4><p>Opens right in the browser, with no extra software.</p></div>
+<div><h4>Audiobooks and video courses</h4><p>Titles split across many files play as one, and resume where you stopped.</p></div></div></div>
+<div class="group"><h3>Listen to your books</h3><div>
+<div><h4>Read aloud in the browser</h4><p>EPUB and TXT books can be read aloud. The built-in voices are made for Korean, so this suits Korean books for now.</p></div>
+<div><h4>Switch between reading and listening</h4><p>Start listening where you stopped reading, and go back to the page where you stopped listening.</p></div></div></div>
+<div class="group"><h3>Safe to leave running</h3><div>
+<div><h4>A lost drive doesn’t empty your library</h4><p>If many files vanish at once, books are not moved to the trash. BookOasis waits for an admin to confirm.</p></div>
+<div><h4>A different shelf for each account</h4><p>Set categories, downloads and age ratings per account, which is handy for families.</p></div>
+<div><h4>Fix problems from the notification</h4><p>Missing and damaged files are grouped by cause, and you can rescan them on the spot.</p></div>
+<div><h4>Skip the folders you don’t need</h4><p>List NAS thumbnail folders or recycle bins in a <code>.bookoasisignore</code> file to leave them out of scans.</p></div></div></div>
+<div class="group"><h3>Add what you need</h3><div>
+<div><h4>Plugins</h4><p>Add book lookups, reading journals, statistics or new-book alerts. Sample plugins help you write your own.</p></div>
+<div><h4>AI tools</h4><p>A built-in MCP server lets assistants such as Claude help organise your library. Write access is off by default.</p></div></div></div>
+</div></section>
+
+<section id="link"><div class="in">
+<h2>Works with the apps and <span class="nb">e-readers</span> you have</h2>
+<p class="lead">Add the address once and sign in with your BookOasis account.</p>
+<table class="stack"><thead><tr><th>App or device</th><th>Address or method</th><th>What you can do</th></tr></thead><tbody>
+<tr><td>Moon+ Reader, KyBook</td><td><code>http://your-server:5930/opds</code></td><td>Browse, search by title or author, download</td></tr>
+<tr><td>Mihon, Tachiyomi</td><td><code>http://your-server:5930/app-opds</code></td><td>Browse and download</td></tr>
+<tr><td>KOReader</td><td><code>http://your-server:5930/opds</code></td><td>Browse, download and sync your position. Comics and PDFs also sync with the web viewer; EPUB and TXT sync between KOReader devices.</td></tr>
+<tr><td>Kobo, Kindle and others</td><td>Pick your device on the web, then “Download for device”</td><td>Get an EPUB converted to fit the screen</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="db"><div class="in">
+<h2>Start small and move when you grow</h2>
+<div class="two"><div><h3>SQLite, the default</h3><div class="big">Up to 50,000 books</div><p>Nothing to set up. A good fit for one person or a family.</p></div>
+<div><h3>MariaDB, optional</h3><div class="big">100,000 books or more</div><p>For very large libraries or many readers. A migration tool moves your book data, reading history and accounts.</p></div></div>
+<p class="after">Somewhere in between? Start with SQLite and move if it gets slow.</p>
+</div></section>
+
+<section id="move"><div class="in two"><div><h2>Coming from Kavita?</h2><p class="lead">The migration tool reads your Kavita database and brings it over. If your book folders have moved, you can correct all the paths at once.</p><p class="after"><a class="btn" href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/migration_guide_en.md">How to migrate</a></p></div><ul><li>Book details</li><li>Covers you changed</li><li>How far you have read</li></ul></div></section>
+
+<section id="install"><div class="in">
+<h2>Install</h2>
+<div class="tabs" role="tablist" aria-label="Choose how to install">
+<button role="tab" id="t0" aria-controls="p0" aria-selected="true">Docker</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Synology NAS</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Windows</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Install script</button>
+</div>
+<div class="pane" role="tabpanel" id="p0" aria-labelledby="t0"><div><h3>Runs a ready-made image</h3><ol><li>Get the source and copy the two settings files.</li><li>In <code>.env</code>, change <code>SECRET_KEY</code> to a long value that is hard to guess.</li><li>In <code>docker-compose.override.yml</code>, enter the path to your books.</li><li>Start it and open <code>http://your-server:5930</code>.</li></ol></div><div class="code"><button type="button">Copy</button><pre tabindex="0">git clone https://github.com/leeyj/BookOasis_stable.git
+cd BookOasis_stable
+cp .env.example .env
+cp docker-compose.override.example.yml docker-compose.override.yml
+
+# edit both files, then start
+docker compose up -d</pre></div></div>
+<div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div><h3>No terminal needed</h3><ol><li>Install Container Manager from Package Center.</li><li>In File Station, create these folders inside <code>docker</code>.</li><li>Create a project in Container Manager and paste the settings from the <a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_install_synology_en.md">Synology guide</a>.</li></ol></div><div class="code"><pre tabindex="0" class="tree">docker/
+  bookoasis/
+    db/
+    covers/
+    cache/
+    tts_audio/
+    plugins/</pre></div></div>
+<div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div><h3>One file installs the packages and starts the server</h3><ol><li>Install git and Python 3.10 or later.</li><li>Get the source and copy <code>.env.example</code> to <code>.env</code>.</li><li>Change <code>SECRET_KEY</code> to a long value that is hard to guess.</li><li>Run <code>run_windows.bat</code> and open <code>http://localhost:5930</code>.</li></ol></div><div class="code"><button type="button">Copy</button><pre tabindex="0">git clone https://github.com/leeyj/BookOasis_stable.git
+cd BookOasis_stable
+copy .env.example .env
+notepad .env
+run_windows.bat</pre></div></div>
+<div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><div><h3>A setup wizard for Linux and macOS</h3><ol><li>Paste the command into a terminal. You need git.</li><li>Choose how to install and where your books are. <strong>The wizard’s questions are in Korean</strong>, so Docker may be easier.</li><li>Open <code>http://your-server:5930</code>.</li></ol></div><div class="code"><button type="button">Copy</button><pre tabindex="0">curl -fsSL https://raw.githubusercontent.com/leeyj/BookOasis_stable/main/get.sh | bash</pre></div></div>
+<p class="note"><strong>Your first sign-in is admin / admin.</strong> You must change the password before you can use the library. Don’t expose the server to the internet until you have.</p>
+<div class="docs"><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_installation_en.md">Full install guide</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_install_oracle_en.md">Oracle free server</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_rclone_gdrive_en.md">Google Drive</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_admin_en.md">Admin guide</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_plugins_en.md">Writing plugins</a></div>
+</div></section>
+
+<section id="faq"><div class="in two"><h2>Questions</h2><div>
+<details open><summary>Does it come with books?</summary><p>No. BookOasis organises and opens the files you already have. It does not provide books or comics.</p></details>
+<details><summary>Can I use it in English?</summary><p>Yes. The interface and the main guides are in English. The install script asks its questions in Korean, and the read-aloud voices are Korean.</p></details>
+<details><summary>Is there a mobile app?</summary><p>There is no official app. Use your phone’s browser, or connect an app such as Moon+ Reader or Mihon.</p></details>
+<details><summary>Can I read books stored on Google Drive?</summary><p>Yes. Mount the drive with rclone and add it as a library. The Google Drive guide above explains how.</p></details>
+<details><summary>Can I modify it?</summary><p>Yes, under the AGPLv3. If you offer a modified version to others as a service, you must publish its source too. Redistributed versions may not use the BookOasis name or logo.</p></details>
+</div></div></section>
+</main>
+
+<footer><div class="in"><div class="f"><h2>Put today’s book<br>on the shelf</h2><div class="row"><a class="btn hot" href="#install">Install</a><a class="btn" href="https://github.com/leeyj/BookOasis_stable">View on GitHub</a></div></div>
+<small>BookOasis is an open-source project released under the GNU AGPLv3. The BookOasis name and logo belong to its original author. This page is based on a design made by a member of the community and describes v3.3.6.</small>
+<p class="legal"><a href="terms.html">Terms of use</a><a href="privacy.html"><strong>Privacy policy</strong></a></p></div></footer>
+</body>
+</html>
