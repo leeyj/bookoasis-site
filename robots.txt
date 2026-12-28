@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leeyj.github.io/bookoasis-site/sitemap.xml

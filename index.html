@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>북오아시스 | 압축을 풀지 않고 바로 읽는 내 서재</title>
+<meta name="description" content="만화 ZIP·CBZ, EPUB, PDF, 오디오북을 내 서버에 두고 브라우저에서 바로 읽는 오픈소스 서재 서버, 북오아시스(BookOasis).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="북오아시스">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="북오아시스 | 압축을 풀지 않고 바로 읽는 내 서재">
+<meta property="og:description" content="만화, 책, 오디오북을 내 서버에 두고 브라우저에서 읽는 오픈소스 서재 서버.">
+<link rel="canonical" href="https://leeyj.github.io/bookoasis-site/">
+<meta property="og:url" content="https://leeyj.github.io/bookoasis-site/">
+<meta property="og:image" content="https://leeyj.github.io/bookoasis-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/BlackHanSans-page.woff2?v=77f10c7e15" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=77f10c7e15">
+<script src="app.js?v=77f10c7e15" defer></script>
+</head>
+<body>
+<header>
+<nav class="in" aria-label="주 메뉴"><b><img src="assets/logo.png" width="38" height="38" alt="">북오아시스</b><div><a href="#how">작동 원리</a><a href="#look">화면</a><a href="#feat">기능</a><a href="#link">연결</a><a href="#install">설치</a><a href="https://github.com/leeyj/BookOasis_stable">GitHub</a></div></nav>
+<div class="pitch in">
+<h1>압축을 풀지 않고 바로 읽는 내 서재</h1>
+<p>만화 ZIP·CBZ부터 EPUB, PDF, 오디오북까지. 파일은 내 서버나 NAS에 그대로 두고, PC와 휴대폰 브라우저에서 펼쳐 읽습니다.</p>
+<div class="row"><a class="btn hot" href="#install">설치하기</a><a class="btn" href="#look">화면 보기</a></div>
+<small>무료 오픈소스(AGPLv3) · Docker, Windows, Linux, macOS</small>
+</div>
+<div class="scene"><svg viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs>
+<path id="fr" d="M0 0C28-52 104-66 158-4C146-8 138-6 132 2C122-10 112-10 104-2C94-14 82-14 74-4C62-14 46-12 0 0Z"/>
+<g id="palm"><path d="M-14 0C-6-90-4-170 26-262L42-258C20-170 16-90 20 0Z" fill="var(--trunk)"/><path d="M4 0C8-90 12-170 36-260L42-258C20-170 16-90 20 0Z" fill="var(--trunk2)"/>
+<g transform="translate(34-260)"><g fill="var(--leaf)"><use href="#fr" transform="rotate(38)"/><use href="#fr" transform="scale(-1 1) rotate(42)"/><use href="#fr" transform="rotate(-48) scale(.8)"/></g><g fill="var(--leaf2)"><use href="#fr" transform="rotate(-8)"/><use href="#fr" transform="scale(-1 1) rotate(-4)"/><use href="#fr" transform="scale(-1 1) rotate(-46) scale(.86)"/></g><circle cx="-7" cy="10" r="10" fill="var(--trunk)"/><circle cx="10" cy="13" r="10" fill="var(--trunk2)"/></g></g>
+<g id="tent"><path d="M0 0L70-108L96 0Z" fill="var(--c)"/><path d="M70-108L166-8L96 0Z" fill="var(--c2)"/><path d="M12 0L70-90L88 0Z" fill="var(--paper2)"/><path d="M24 0L70-72L80 0Z" fill="var(--paper)"/></g>
+</defs>
+<circle cx="1230" cy="150" r="66" fill="var(--sun)"/>
+<path d="M0 560C180 500 330 520 520 552C740 590 900 470 1130 486C1270 496 1360 530 1440 512V800H0Z" fill="var(--d1)"/>
+<g class="tent-red"><use href="#tent" transform="translate(1290 520) scale(.78)"/></g>
+<g class="tent-blue"><use href="#tent" transform="translate(610 578) scale(.62)"/></g>
+<path d="M0 640C220 560 420 590 640 624C880 660 1180 540 1440 590V800H0Z" fill="var(--d2)"/>
+<path d="M0 640C220 560 420 590 640 624C500 640 330 650 0 720Z" fill="var(--d1)" opacity=".55"/>
+<use id="pl" href="#palm" transform="translate(800 520) scale(1.02)"/><use href="#palm" transform="translate(1270 500) scale(-1.2 1.2)"/><use href="#palm" transform="translate(1060 480) scale(.72)"/>
+<path d="M0 730C260 660 420 720 640 762C900 806 1200 740 1440 744V800H0Z" fill="var(--d3)"/>
+<path d="M0 730C260 660 420 720 640 762C420 750 240 740 0 790Z" fill="var(--d2)" opacity=".7"/>
+</svg>
+<div class="shots"><img class="pc" src="assets/img/pc-home.webp" width="1600" height="1000" alt="북오아시스 PC 홈 화면. 최근 읽은 책과 새로 추가된 책의 표지가 줄지어 있다"><img class="ph" src="assets/img/mobile-comic.webp" width="600" height="1298" alt="휴대폰에서 연 만화 한 쪽"></div></div>
+</header>
+
+<main>
+<section id="how"><div class="in">
+<h2>1GB짜리 만화도 지금 볼 한 쪽만 꺼냅니다</h2>
+<p class="lead">북오아시스는 압축 파일 안에서 각 쪽이 어디에 있는지 미리 적어 둡니다. 책을 펼치면 그 자리로 바로 가서 한 쪽만큼만 읽습니다. 막대를 움직여 보세요.</p>
+<div class="lab"><div>
+<div class="file"><strong>별바다 표류기 01.cbz</strong><small>200쪽 · 1,000MB</small></div>
+<div class="zip" id="zip" aria-hidden="true"></div>
+<label for="page">읽을 쪽: <strong id="pn">74</strong>쪽</label>
+<input type="range" id="page" min="1" max="200" value="74">
+</div><div>
+<div class="bar"><div><span>압축을 모두 풀 때</span><strong>1,000MB</strong></div><u><i></i></u></div>
+<div class="bar me"><div><span>북오아시스</span><strong>5MB</strong></div><u><i></i></u></div>
+<p class="off"><small id="off">파일 앞에서 365MB 지점으로 가서 5MB만 읽습니다</small></p>
+</div></div>
+<small>모든 쪽의 크기가 같다고 가정한 계산 예시입니다. 실제로 잰 성능이 아닙니다.</small>
+<div class="steps"><div><h3>디스크를 두 배로 쓰지 않음</h3><p>압축을 푼 사본을 만들지 않습니다. 원본 파일도 그대로 둡니다.</p></div><div><h3>다음 쪽은 미리 준비</h3><p>지금 쪽을 읽는 동안 다음 쪽을 받아 두어 넘길 때 덜 기다립니다.</p></div><div><h3>큰 파일은 나중에 천천히</h3><p>분석이 오래 걸리는 파일은 뒤에서 따로 처리해, 그동안에도 책을 읽을 수 있습니다.</p></div></div>
+</div></section>
+
+<section id="look"><div class="in">
+<h2>PC에서도 휴대폰에서도 같은 서재</h2>
+<p class="lead">북오아시스 3.3.6의 실제 화면입니다. 그림을 누르면 크게 볼 수 있습니다.</p>
+<div class="tabs" role="tablist" aria-label="화면 고르기">
+<button role="tab" id="g0" aria-controls="v0" aria-selected="true">홈</button><button role="tab" id="g1" aria-controls="v1" aria-selected="false" tabindex="-1">책장</button><button role="tab" id="g2" aria-controls="v2" aria-selected="false" tabindex="-1">작품 정보</button><button role="tab" id="g3" aria-controls="v3" aria-selected="false" tabindex="-1">만화 보기</button><button role="tab" id="g4" aria-controls="v4" aria-selected="false" tabindex="-1">소설 보기</button>
+</div>
+<figure class="shot" role="tabpanel" id="v0" aria-labelledby="g0"><figcaption>읽던 책과 새로 들어온 책, 올해 독서 목표가 한 화면에 모입니다.</figcaption><a href="assets/img/pc-home.webp"><img class="pc" loading="lazy" src="assets/img/pc-home.webp" width="1600" height="1000" alt="PC 홈 화면"></a><a class="m" href="assets/img/mobile-home.webp"><img class="ph" loading="lazy" src="assets/img/mobile-home.webp" width="600" height="1298" alt="휴대폰 홈 화면"></a></figure>
+<figure class="shot" role="tabpanel" id="v1" aria-labelledby="g1" hidden><figcaption>카테고리별로 표지를 늘어놓고 가나다순이나 작가별로 찾습니다.</figcaption><a href="assets/img/pc-grid.webp"><img class="pc" loading="lazy" src="assets/img/pc-grid.webp" width="1600" height="1000" alt="PC 책장 화면"></a><a class="m" href="assets/img/mobile-grid.webp"><img class="ph" loading="lazy" src="assets/img/mobile-grid.webp" width="600" height="1298" alt="휴대폰 책장 화면"></a></figure>
+<figure class="shot" role="tabpanel" id="v2" aria-labelledby="g2" hidden><figcaption>줄거리와 권별 진행률을 보고, 읽던 권부터 이어 읽습니다.</figcaption><a href="assets/img/pc-detail.webp"><img class="pc" loading="lazy" src="assets/img/pc-detail.webp" width="1600" height="1000" alt="PC 작품 정보 화면"></a><a class="m" href="assets/img/mobile-detail.webp"><img class="ph" loading="lazy" src="assets/img/mobile-detail.webp" width="600" height="1298" alt="휴대폰 작품 정보 화면"></a></figure>
+<figure class="shot" role="tabpanel" id="v3" aria-labelledby="g3" hidden><figcaption>PC에서는 두 쪽을 나란히, 휴대폰에서는 한 쪽씩 화면에 맞춰 보여 줍니다.</figcaption><a href="assets/img/pc-comic.webp"><img class="pc" loading="lazy" src="assets/img/pc-comic.webp" width="1600" height="1000" alt="PC 만화 보기 화면"></a><a class="m" href="assets/img/mobile-comic.webp"><img class="ph" loading="lazy" src="assets/img/mobile-comic.webp" width="600" height="1298" alt="휴대폰 만화 보기 화면"></a></figure>
+<figure class="shot" role="tabpanel" id="v4" aria-labelledby="g4" hidden><figcaption>화면 크기에 맞춰 글이 다시 배치됩니다. 배경 테마도 고를 수 있습니다.</figcaption><a href="assets/img/pc-epub.webp"><img class="pc" loading="lazy" src="assets/img/pc-epub.webp" width="1600" height="1000" alt="PC 소설 보기 화면"></a><a class="m" href="assets/img/mobile-epub.webp"><img class="ph" loading="lazy" src="assets/img/mobile-epub.webp" width="600" height="1298" alt="휴대폰 소설 보기 화면"></a></figure>
+<p class="after"><small>화면 속 책은 모두 이 페이지를 위해 AI로 그린 가상의 작품입니다.</small></p>
+</div></section>
+
+<section id="feat"><div class="in">
+<h2>읽기, 듣기, 정리를 한곳에서</h2>
+<div class="group"><h3>형식마다 맞는 뷰어</h3><div>
+<div><h4>만화와 웹툰</h4><p>두 쪽 보기, 오른쪽에서 왼쪽으로 읽기, 세로 스크롤, 자동 넘김을 고를 수 있습니다.</p></div>
+<div><h4>EPUB·TXT</h4><p>배경 테마를 바꾸고 북마크를 남깁니다. PC에서는 형광펜과 메모도 쓸 수 있습니다.</p></div>
+<div><h4>PDF</h4><p>다른 프로그램 없이 브라우저에서 바로 엽니다.</p></div>
+<div><h4>오디오북과 영상 강의</h4><p>여러 파일로 나뉘어 있어도 한 작품으로 묶어 이어서 재생합니다.</p></div></div></div>
+<div class="group"><h3>눈이 피곤하면 듣기</h3><div>
+<div><h4>브라우저가 읽어 주는 책</h4><p>EPUB과 TXT를 음성으로 듣습니다. 음성 모델은 처음 한 번만 내려받습니다.</p></div>
+<div><h4>읽던 곳부터 듣기</h4><p>눈으로 읽다 멈춘 자리부터 듣고, 듣다 멈춘 자리부터 다시 읽습니다.</p></div></div></div>
+<div class="group"><h3>오래 맡겨도 되는 서재</h3><div>
+<div><h4>드라이브가 끊겨도 그대로</h4><p>파일이 한꺼번에 사라지면 책을 휴지통으로 보내지 않고 관리자의 확인을 기다립니다.</p></div>
+<div><h4>계정마다 다른 책장</h4><p>볼 수 있는 카테고리, 다운로드, 열람 등급을 계정별로 정합니다. 가족과 함께 쓰기 좋습니다.</p></div>
+<div><h4>문제는 알림에서 바로 해결</h4><p>사라지거나 손상된 파일을 원인별로 보여 주고, 그 자리에서 다시 스캔할 수 있습니다.</p></div>
+<div><h4>필요 없는 폴더는 제외</h4><p>NAS의 썸네일 폴더나 휴지통은 <code>.bookoasisignore</code> 파일에 적어 스캔에서 뺍니다.</p></div></div></div>
+<div class="group"><h3>필요한 만큼 넓히기</h3><div>
+<div><h4>플러그인</h4><p>책 정보 검색, 독후감, 통계, 새 책 알림 같은 기능을 골라 붙입니다. 예제를 보고 직접 만들 수도 있습니다.</p></div>
+<div><h4>AI 도구 연결</h4><p>내장 MCP 서버로 Claude 같은 AI에게 서재 정리를 도와 달라고 할 수 있습니다. 쓰기 기능은 기본으로 꺼져 있습니다.</p></div></div></div>
+</div></section>
+
+<section id="link"><div class="in">
+<h2>쓰던 앱과 전자책 단말기에서도</h2>
+<p class="lead">앱에 주소를 한 번 등록하고 북오아시스 계정으로 로그인하면 됩니다.</p>
+<table class="stack"><thead><tr><th>앱·기기</th><th>등록할 주소나 방법</th><th>할 수 있는 일</th></tr></thead><tbody>
+<tr><td>Moon+ Reader, KyBook</td><td><code>http://서버주소:5930/opds</code></td><td>목록 보기, 제목·작가 검색, 내려받기</td></tr>
+<tr><td>Mihon(미혼), Tachiyomi</td><td><code>http://서버주소:5930/app-opds</code></td><td>목록 보기, 내려받기</td></tr>
+<tr><td>KOReader</td><td><code>http://서버주소:5930/opds</code></td><td>목록 보기, 내려받기, 읽은 위치 동기화. 만화와 PDF는 웹과도 이어지고, EPUB과 TXT는 KOReader 기기끼리 이어집니다.</td></tr>
+<tr><td>Kobo, Kindle 등</td><td>웹에서 기기를 고른 뒤 “기기용 받기”</td><td>기기 화면에 맞춰 변환한 EPUB 받기</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="db"><div class="in">
+<h2>작게 시작하고, 커지면 옮기세요</h2>
+<div class="two"><div><h3>SQLite, 기본값</h3><div class="big">5만 권 이하</div><p>따로 설정할 것이 없습니다. 혼자 또는 가족과 쓰기에 알맞습니다.</p></div>
+<div><h3>MariaDB, 선택</h3><div class="big">10만 권 이상</div><p>책이 아주 많거나 여럿이 함께 쓸 때 알맞습니다. 책 정보와 읽은 기록, 계정은 이전 도구로 옮깁니다.</p></div></div>
+<p class="after">그 사이라면 SQLite로 시작해 보고, 느려질 때 옮겨도 됩니다.</p>
+</div></section>
+
+<section id="move"><div class="in two"><div><h2>Kavita를 쓰고 있었다면</h2><p class="lead">이전 도구가 Kavita 데이터베이스를 읽어 그대로 옮겨 줍니다. 책 폴더의 위치가 바뀌었어도 경로를 한꺼번에 고칠 수 있습니다.</p><p class="after"><a class="btn" href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/migration_guide.md">이전 방법 보기</a></p></div><ul><li>책 정보</li><li>직접 바꾼 표지</li><li>어디까지 읽었는지</li></ul></div></section>
+
+<section id="install"><div class="in">
+<h2>설치하기</h2>
+<div class="tabs" role="tablist" aria-label="설치 방법 고르기">
+<button role="tab" id="t0" aria-controls="p0" aria-selected="true">설치 마법사</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Docker</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Synology NAS</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Windows</button>
+</div>
+<div class="pane" role="tabpanel" id="p0" aria-labelledby="t0"><div><h3>Linux와 macOS에서 가장 쉬운 방법입니다</h3><ol><li>터미널에 명령을 붙여 넣습니다. git이 필요합니다.</li><li>묻는 대로 설치 방식과 책 폴더를 정합니다.</li><li>브라우저에서 <code>http://서버주소:5930</code>을 엽니다.</li></ol></div><div class="code"><button type="button">복사</button><pre tabindex="0">curl -fsSL https://raw.githubusercontent.com/leeyj/BookOasis_stable/main/get.sh | bash</pre></div></div>
+<div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div><h3>미리 만들어 둔 이미지를 받아 실행합니다</h3><ol><li>소스를 받고 설정 파일 두 개를 복사합니다.</li><li><code>.env</code>의 <code>SECRET_KEY</code>를 길고 추측하기 어려운 값으로 바꿉니다.</li><li><code>docker-compose.override.yml</code>에 책 폴더 경로를 적습니다.</li><li>실행한 뒤 <code>http://서버주소:5930</code>을 엽니다.</li></ol></div><div class="code"><button type="button">복사</button><pre tabindex="0">git clone https://github.com/leeyj/BookOasis_stable.git
+cd BookOasis_stable
+cp .env.example .env
+cp docker-compose.override.example.yml docker-compose.override.yml
+
+# 두 파일을 고친 뒤 실행
+docker compose up -d</pre></div></div>
+<div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div><h3>터미널 없이 화면에서 설치합니다</h3><ol><li>패키지 센터에서 Container Manager를 설치합니다.</li><li>File Station의 <code>docker</code> 폴더 안에 아래 구조대로 폴더를 만듭니다.</li><li>Container Manager에서 프로젝트를 만들고 <a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_install_synology.md">Synology 안내</a>에 있는 설정을 붙여 넣습니다.</li></ol></div><div class="code"><pre tabindex="0" class="tree">docker/
+  bookoasis/
+    db/
+    covers/
+    cache/
+    tts_audio/
+    plugins/</pre></div></div>
+<div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><div><h3>실행 파일이 필요한 패키지까지 설치합니다</h3><ol><li>Python 3.10 이상과 git을 설치합니다.</li><li>소스를 받고 <code>.env.example</code>을 <code>.env</code>로 복사합니다.</li><li><code>SECRET_KEY</code>를 길고 추측하기 어려운 값으로 바꿉니다.</li><li><code>run_windows.bat</code>을 실행하고 <code>http://localhost:5930</code>을 엽니다.</li></ol></div><div class="code"><button type="button">복사</button><pre tabindex="0">git clone https://github.com/leeyj/BookOasis_stable.git
+cd BookOasis_stable
+copy .env.example .env
+notepad .env
+run_windows.bat</pre></div></div>
+<p class="note"><strong>첫 로그인은 admin / admin 입니다.</strong> 비밀번호를 바꿔야 서재를 쓸 수 있습니다. 바꾸기 전에는 인터넷에 공개하지 마세요.</p>
+<div class="docs"><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_installation.md">자세한 설치 안내</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_install_oracle.md">오라클 무료 서버</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_rclone_gdrive.md">구글 드라이브 연결</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_admin.md">관리자 안내</a><a href="https://github.com/leeyj/BookOasis_stable/blob/main/docs/guide_plugins.md">플러그인 만들기</a></div>
+</div></section>
+
+<section id="faq"><div class="in two"><h2>자주 묻는 질문</h2><div>
+<details open><summary>책도 들어 있나요?</summary><p>아니요. 내가 가진 파일을 정리하고 읽는 프로그램입니다. 책이나 만화는 제공하지 않습니다.</p></details>
+<details><summary>휴대폰 앱이 있나요?</summary><p>공식 앱은 없습니다. 휴대폰 브라우저로 접속하거나, Moon+ Reader나 Mihon 같은 앱에 연결해 읽습니다.</p></details>
+<details><summary>구글 드라이브에 있는 책도 읽을 수 있나요?</summary><p>네. rclone으로 드라이브를 연결한 뒤 책장으로 등록합니다. 위의 “구글 드라이브 연결” 안내를 참고하세요.</p></details>
+<details><summary>아이폰에서도 듣기가 되나요?</summary><p>iPhone 15 Pro, iPad mini 7 이상을 권장합니다. iPhone 14 이하에서는 자주 끊깁니다. 대신 관리자가 서버에서 음성을 미리 만들어 두면 느린 기기에서도 들을 수 있습니다.</p></details>
+<details><summary>고쳐서 써도 되나요?</summary><p>네. AGPLv3 조건에 따라 고치고 배포할 수 있습니다. 고친 버전을 다른 사람에게 서비스로 제공하면 그 소스도 공개해야 합니다. 다시 배포할 때는 BookOasis라는 이름과 로고를 쓸 수 없습니다.</p></details>
+</div></div></section>
+</main>
+
+<footer><div class="in"><div class="f"><h2>오늘 읽을 책부터<br>꽂아 보세요</h2><div class="row"><a class="btn hot" href="#install">설치하기</a><a class="btn" href="https://github.com/leeyj/BookOasis_stable">GitHub에서 보기</a></div></div>
+<small>BookOasis는 GNU AGPLv3로 배포되는 오픈소스 프로젝트입니다. BookOasis 이름과 로고의 권리는 원작자에게 있습니다. 이 페이지는 커뮤니티에서 만들어 준 디자인을 바탕으로 했으며, v3.3.6 기준입니다.</small>
+<p class="legal"><a href="terms.html">이용약관</a><a href="privacy.html"><strong>개인정보처리방침</strong></a></p></div></footer>
+</body>
+</html>
