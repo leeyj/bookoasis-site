@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leeyj.github.io/bookoasis-site/sitemap.xml
+Sitemap: https://bookoasis.carls-dev.org/sitemap.xml
